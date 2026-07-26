@@ -1,0 +1,12 @@
+{
+  "method": "Conditional KDE",
+  "city": "NY",
+  "artifact_type": "nonparametric_model_configuration",
+  "estimator": "context-conditioned Gaussian kernel regression",
+  "context_normalization": "training-split z-score",
+  "kde_neighbors": 256,
+  "kde_bandwidth": 0.22,
+  "point_estimator": "kernel-weighted mean of neighboring normalized coordinates",
+  "coordinate_bounds": [0.0, 1.0],
+  "seed": 42
+}

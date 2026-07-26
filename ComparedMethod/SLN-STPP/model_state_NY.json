@@ -1,0 +1,17 @@
+{
+  "method": "SLN-STPP",
+  "city": "NY",
+  "artifact_type": "nonparametric_model_configuration",
+  "factorization": "separable temporal and spatial KDE",
+  "temporal_estimator": "Gaussian KDE on positive log inter-event gaps",
+  "spatial_estimator": "bounded Gaussian KDE with kernel-mass edge correction",
+  "selected_time_bandwidth": 1.0,
+  "selected_spatial_bandwidth": 0.12,
+  "time_bandwidth_candidates": [0.2, 0.35, 0.5, 0.75, 1.0],
+  "spatial_bandwidth_candidates": [0.02, 0.04, 0.06, 0.08, 0.12],
+  "train_gap_median_days": 0.07024286677026087,
+  "maximum_temporal_support_size": 256,
+  "maximum_spatial_history_size": 128,
+  "spatial_search_grid_size": 16,
+  "coordinate_bounds": [0.0, 1.0]
+}

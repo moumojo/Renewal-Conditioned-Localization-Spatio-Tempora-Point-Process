@@ -1,0 +1,13 @@
+{
+  "method": "TKDE",
+  "city": "NY",
+  "artifact_type": "nonparametric_model_configuration",
+  "estimator": "Gaussian KDE on positive log inter-event gaps",
+  "selected_time_bandwidth": 1.0,
+  "bandwidth_candidates": [0.2, 0.35, 0.5, 0.75, 1.0],
+  "bandwidth_selection": "validation Time MAE",
+  "train_gap_median_days": 0.07024286677026087,
+  "maximum_gap_support_size": 256,
+  "point_estimator": "mode on a 512-point continuous log-gap grid",
+  "grid_extension_in_bandwidths": 3.0
+}
