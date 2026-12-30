@@ -5,7 +5,8 @@ Spatio-Temporal Point Process (RCL-STPP)** for next-accident forecasting. This
 public example uses New York to reproduce the paper's event-level pipeline:
 predict the next inter-accident interval, condition spatial competition on the
 predicted arrival state, retain multiple regional hypotheses, and refine the
-next location in continuous coordinates.
+next location in continuous coordinates.For paper"When Accidents Happen Shapes
+Where They Occur: Proactive Traffic Safety Prediction from Irregular Event Histories"
 
 ## Components
 
